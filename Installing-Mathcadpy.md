@@ -22,6 +22,6 @@ Start a fresh python script, and type the following:
     
 Save and then run the script. You should see an output similar to the following in the terminal window:
 
-![alt text](https://github.com/MattWoodhead/MathcadPy/blob/master/documentation/Example_000.PNG "Fetching the Mathcad version - terminal output")
+![alt text](https://github.com/MattWoodhead/MathcadPy/blob/master/documentation/Images/Example_000.PNG "Fetching the Mathcad version - terminal output")
 
 Note that there may be a slight delay whilst Mathcad loads if you do not already have it open.
